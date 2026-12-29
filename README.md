@@ -47,7 +47,7 @@ That runs on the free key.
 ## Install
 
 ```bash
-pip install git+https://github.com/BoxingAPI/python-sdk
+pip install boxingapi
 ```
 
 Python 3.9 or newer. The only dependency is [httpx](https://www.python-httpx.org).
